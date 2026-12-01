@@ -2,7 +2,8 @@
 
 A self-balancing Reaction Wheel Pendulum built to practice mechanical design, real-time embedded control loops, and dynamic stabilization as a foundation for legged and humanoid robotics.
 
-<!-- Drop a SolidWorks render or test video/GIF here! -->
+<!-- Drop a SolidWorks render or test video/GIF here! --><img width="814" height="1177" alt="cad-preview" src="https://github.com/user-attachments/assets/b79b273b-6a5a-4f0b-978f-6d321a6469e5" />
+
 ![CAD Assembly](media/cad-preview.png)
 
 ## Project Status

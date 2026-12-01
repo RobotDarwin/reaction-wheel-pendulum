@@ -4,7 +4,7 @@ A self-balancing Reaction Wheel Pendulum built to practice mechanical design, re
 
 <!-- Drop a SolidWorks render or test video/GIF here! --><img width="814" height="1177" alt="cad-preview" src="https://github.com/user-attachments/assets/b79b273b-6a5a-4f0b-978f-6d321a6469e5" />
 
-![CAD Assembly](media/cad-preview.png)
+
 
 ## Project Status
 - [x] Initial CAD design (220mm arm, flywheel, electronics mounts)
